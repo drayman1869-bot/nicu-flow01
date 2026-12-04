@@ -1,0 +1,12 @@
+{
+  "appId": "app.nicuflow.mobile",
+  "appName": "NICU Flow",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
